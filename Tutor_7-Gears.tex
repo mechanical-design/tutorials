@@ -17,9 +17,14 @@
 \section*{In-class activities}
 
 \begin{enumerate}
-    \item A pair of gears consist of a 20 teeth pinion meshing with a 120 teeth gear. The module is 4 mm. Calculate the pitch circle of the pinion and gear, the center distance, and the gear ratio.
-    \item Two modules of 3 mm gears are to be mounted on a center distance of 360 mm. The speed ratio is 1/3. Determine the number of teeth in each gear.
-    \item Calculate the speed ratio for the compound chain shown below. If the input gear rotates clockwise, in which direction does the output rotate?
+    \item Describe the different types of gears and their applications.
+    \item Discuss the importance of gear material selection and lubrication.
+    \item Explain possible failure modes in gears and how to prevent them.
+    \item Explain the concept of gear ratio and how it affects torque and speed.
+    \item Define gear train and provide examples of its use in mechanical systems.
+    \item A pair of gears consist of a 20 teeth pinion meshing with a 120 teeth gear. The module is 4 mm. Calculate the pitch circle of the pinion and gear. Find the center distance,c.
+    \item Two modules of 3 mm gears are to be mounted on a center distance of 360 mm. The speed ratio is 1/3. Determine the number of teeth in each gear.\\
+    \item Calculate the speed ratio for the compound gear chain shown below. If the input gear rotates clockwise, in which direction does the output rotate?
     
     \begin{table}[h]
     \centering
@@ -35,18 +40,8 @@
         \centering
         \includegraphics[width=0.5\textwidth]{t7-class1.png}
     \end{figure}
+
     \end{enumerate}
-
-
-
-\section*{Theory}
-\begin{enumerate}
-    \item Describe the different types of gears and their applications.
-    \item Discuss the importance of gear material selection and lubrication.
-    \item Explain possible failure modes in gears and how to prevent them.
-    \item Explain the concept of gear ratio and how it affects torque and speed.
-    \item Define gear train and provide examples of its use in mechanical systems.
-\end{enumerate}
 
 \newpage
 \section*{Calculations}
@@ -78,13 +73,45 @@ $d_1=m \times N_1=108mm$\\
 $d_2=m \times N_2=180mm$\\
 $d_3=m \times N_3=300mm$\\
 
-Gear 1 and 2\\
+Find speed of gear 2
+\begin{equation*}
+    \begin{aligned}
+    \dfrac{N_1}{N_2}&=\dfrac{n_2}{n_1}\\
+    \dfrac{18}{30}&=\dfrac{n_2}{1600}\\
+    n_2&=960rpm
+    \end{aligned}
+\end{equation*}
+
+Find speed of gear 3
+\begin{equation*}
+    \begin{aligned}
+    \dfrac{N_2}{N_3}&=\dfrac{n_3}{n_2}\\
+    \dfrac{30}{50}&=\dfrac{n_3}{960}\\
+    n_3&=576rpm
+    \end{aligned}
+\end{equation*}
+
+\newpage
+Summarize in table\\
+
+\begin{tabular}{|c|c|c|c|}
+\hline
+Gear & N & n (rpm) & d (mm) \\
+\hline
+1 & 20 & 1600 & 108 \\
+2 & 30 & 960 & 180 \\
+3 & 50 & 576 & 300 \\
+\hline
+\end{tabular}
+
+
+\vspace{10pt}
+\textbf{Between Gear 1 and 2}\\
 \begin{figure}[h]
     \centering
     \includegraphics[width=0.5\textwidth]{t7-q1-2.png}
 \end{figure}
 
-\newpage
 Draw FBD between gear 1 and gear 2\\
 
 \begin{enumerate}
@@ -133,7 +160,7 @@ Radial force on gear 1,
 
 $Fr_1=F_{r2}=3218.17N$\\
 
-Gear 2 and 3
+\textbf{Between Gear 2 and 3}
 
 \begin{figure}[h]
     \centering
@@ -142,14 +169,7 @@ Gear 2 and 3
 
 Radius of gear 2, $r_2=\dfrac{d_2}{2}=0.09m$\\
 
-Find speed of gear 2
-\begin{equation*}
-    \begin{aligned}
-    \dfrac{N_1}{N_2}&=\dfrac{n_2}{n_1}\\
-    \dfrac{18}{30}&=\dfrac{n_2}{1600}\\
-    n_2&=960rpm
-    \end{aligned}
-\end{equation*}
+
 
 Draw FBD between gear 2 and gear 3
 
@@ -215,12 +235,33 @@ gears 3 and 4.
 \textbf{Question 3}
 \vspace{10pt}
 
-The gear train in Figure Q3 is required to transmit the power of 40 kW at 1500 rpm from pinion 1. The ratio of speed between gear 1 and 2 is 5:2. Due to limited space, the ratio number of teeth on gear 3 to gear 4 is 1:3 with module of 4 mm and a pressure angle of 20. 
+Figure Q3 shows four meshing gears having a module of 6mm and 20° pressure
+angle. The 70 rpm, 5 kW motor is connected to Gear 1 ($N_1 = 100$) on shaft A which
+couples in turn to Gear 2 ($N_2 = 80$) that directly drives Gear 3 ($N_3 = 50$) on shaft B. The
+output Gear 4 ($N_4= 200$) is mounted on shaft C, which eventually drives a machine.
 
 \begin{figure}[h]
     \centering
     \includegraphics[width=0.75\textwidth]{t7-q3-1.png}
     \caption{Figure Q3}
+\end{figure}
+
+\begin{enumerate}[label=(\roman*)]
+    \item Determine the magnitude and direction of speed for output Gear 4.
+    \item Determine the tangential and radial forces between Gear 1 and 2 and between Gear 3 and 4.
+    \item If the speed of Gear 4 increases by 40\%, evaluate the new power produced by Gear 3.
+\end{enumerate}
+
+\newpage
+\textbf{Question 4}
+\vspace{10pt}
+
+The gear train in Figure Q4 is required to transmit the power of 40 kW at 1500 rpm from pinion 1. The ratio of speed between gear 1 and 2 is 5:2. Due to limited space, the ratio number of teeth on gear 3 to gear 4 is 1:3 with module of 4 mm and a pressure angle of 20. 
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.75\textwidth]{t7-q4-1.png}
+    \caption{Figure Q4}
 \end{figure}
 
 \begin{enumerate}[label=(\roman*)]
@@ -255,6 +296,16 @@ The gear train in Figure Q3 is required to transmit the power of 40 kW at 1500 r
 \textbf{Q3}
 
 \begin{enumerate}
+    \item $n_4=21.88rpm$. The direction of rotation of gear 4 is anticlockwise, similar to gear 1.
+    \item Between gear 1 and 2, $F_{t2} = F_{t1}= 2273.63 \text{ N}$, $F_{r2} = F_{r1} = 827.53 \text{ N}$\\ 
+    Between gear 3 and 4, $F_{t4} = F_{t3} = 3637.8 \text{ N}$, $F_{r4} = F_{r3} = 1324.1 \text{ N}$.
+    \item New power, $P_3' = 7000 \text{ W}$
+
+\end{enumerate}
+
+\textbf{Q4}
+
+\begin{enumerate}
     \item $N_1=50, N_2=125, N_3=25, N_4=75$
     \item $r_1=100mm, r_2=250mm, r_3=50mm, r_4=150mm$
     \item $n_2=600rpm, n_3=600rpm, n_4=200rpm$
@@ -264,7 +315,7 @@ The gear train in Figure Q3 is required to transmit the power of 40 kW at 1500 r
     \item R1=5114.02N, R2=10690N
 \end{enumerate}
 
-Well-defined Questions
+\textbf{Well-defined Questions}
 \begin{enumerate}[label=(\roman*)]
     \item When the number of teeth of gear 4 is reduced, the speed of gear 4 increases
 from 200 rpm to 231 rpm, while the torque of gear 4 decreases from 1909.86 Nm
